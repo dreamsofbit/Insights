@@ -21,15 +21,15 @@ To look at new projects -
 3. What are the design decisions.
 4. What are constraints - to make it reliable, safe & secure.
 
-Fundamental Understanding -
+## Fundamental Understanding 
 System can be reduced to these 3 things :
 1. Information - what exists 
 2. Transformation - changing information from one form, state, or meaning to another
 3. Constraints - rules, limits, permissions, or conditions that restrict what transformations are allowed
 
-Few insights -
-Language is a way of transforming abstract things (logic) into technical terms.
-The system is a collection of many entities & processes, which are communicating between each other for shared goal.
+## Few insights -
+1. Language is a way of transforming abstract things (logic) into technical terms.
+2. The system is a collection of many entities & processes, which are communicating between each other for shared goal.
 
 
 *Evolving. Unfinished.*
